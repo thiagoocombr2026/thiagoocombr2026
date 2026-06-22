@@ -1,52 +1,57 @@
 # Thiago Oliveira
 
-**Executivo · Empreendedor · Cooperativista**
+<p align="center">
+  <img src="https://placehold.co/840x300/0d1117/58a6ff/png?text=Substitua+por+sua+foto" alt="Foto de Thiago Oliveira" width="62%" />
+</p>
+
+<p align="center"><em>
+Transformei a curiosidade executiva em método.<br><br>
+Passei anos aprendendo como o dinheiro, o poder e as estruturas funcionam por dentro das organizações — e percebi que a próxima fronteira não é mais eficiência operacional. É inteligência distribuída: agentes de IA tomando decisões, finanças estruturadas com rigor de engenharia, e modelos cooperativistas que devolvem valor a quem constrói.<br><br>
+Não venho ao território dos programadores fingir que sou um deles. Venho como executivo que aprendeu a linguagem da máquina para traduzir tecnologia em decisão de negócio.<br><br>
+Se há um conselho sobre trilhar o próprio caminho, é este: una mundos que ninguém pensou em unir. É no encontro entre gestão e tecnologia que mora a vantagem que ninguém mais tem.
+</em></p>
+
+<p align="center"><a href="mailto:thiagoo.contato@gmail.com">entre em contato →</a></p>
 
 ---
 
-## Sobre Mim
+## Atualmente
 
-Sou executivo formado em **Sistemas de Informação** que percebeu algo fundamental: a tecnologia não pertence aos programadores — pertence aos que conseguem imaginar o futuro e têm coragem de construir nele.
+**Construindo** — Agentes de IA aplicados à decisão executiva, análise financeira e automação de processos, com foco em ambiente cooperativista.
 
-Passei anos em corporações aprendendo como funciona o poder, o dinheiro e as estruturas. Depois descobri que as melhores ideias não nascem dentro de prédios com ar condicionado — nascem nas margens, nos experimentos, nos projetos que ninguém pagou para existir.
+**Pesquisando** — Finanças estruturadas, governança cooperativa digital e o uso de LLMs como camada de inteligência para gestão.
 
-A revolução que nos espera não é de código. É de **inteligência coletiva, decisões estruturadas por IA, e modelos econômicos que colocam as pessoas em primeiro lugar**. É por isso que estou aqui.
+**Compartilhando** — Estudos, frameworks e experimentos na intersecção entre negócio, finanças e tecnologia. Para executivos que querem entender código — e para desenvolvedores que querem entender negócio.
 
----
-
-## Por que GitHub
-
-GitHub virou a ágora do século XXI. Mas tem um vazio: **executivos e empreendedores falando com programadores em tempo real sobre o que realmente importa**.
-
-Estou aqui para fechar esse vazio. Para trazer pesquisa em finanças estruturadas, frameworks de decisão, estudos sobre cooperativismo e casos de empreendedorismo — tudo compartilhado com o mesmo rigor técnico que um repositório de código merece.
-
-Se você é programador, este é seu ponto de vista sobre negócios.  
-Se você é executivo, esta é sua chance de conversar com quem realmente entende tecnologia.
+**Aberto a** — Conexões, colaborações e conversas sobre IA, empreendedorismo e cooperativismo · ✉️ thiagoo.contato@gmail.com
 
 ---
 
-## Foco Atual
+## Pesquisa & Conteúdo
 
-**Pesquisa em:**
-- Agentes de IA para decisão executiva
-- Finanças estruturadas e análise quantitativa
-- Modelos cooperativistas em tecnologia
-- Automação de processos estratégicos
-
-**Buscando colaboração em:**
-- Desenvolvimento de agentes LLM para gestão
-- Ferramentas open-source para análise financeira
-- Pesquisa em cooperativismo digital
-- Comunidades que conectam negócio e tecnologia
+> *Em construção.* Aqui vão entrar minhas publicações e estudos sobre IA aplicada a finanças, empreendedorismo e cooperativismo.
+> *(Adicione aqui links para artigos, vídeos ou posts — substitua este bloco quando tiver o conteúdo.)*
 
 ---
 
-## Ferramentas
+## Projetos
+
+| Projeto | Foco |
+|---|---|
+| [**iucoop**](https://github.com/thiagoocombr2026/iucoop) | Cooperativismo digital · *ajuste a descrição* |
+| [**coopcup**](https://github.com/thiagoocombr2026/coopcup) | Iniciativa cooperativista · *ajuste a descrição* |
+| [**suporte.movel**](https://github.com/thiagoocombr2026/suporte.movel) | Ferramenta de suporte · *ajuste a descrição* |
+
+> *Fixe seus melhores repositórios em "Customize your pins" no topo do perfil para destacá-los.*
+
+---
+
+## Caixa de Ferramentas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=flat&logo=anthropic&logoColor=white)
 
 ---
 
@@ -57,4 +62,4 @@ Se você é executivo, esta é sua chance de conversar com quem realmente entend
 
 ---
 
-**Formado em Sistemas de Informação · Aprendizado contínuo em IA, finanças e cooperativismo · Brasil 🇧🇷**
+<sub>Formado em Sistemas de Informação · Executivo · Brasil 🇧🇷 · Aprendizado contínuo em IA, finanças e cooperativismo</sub>
