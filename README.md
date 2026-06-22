@@ -1,7 +1,7 @@
 # Thiago Oliveira
 
 <p align="center">
-  <img src="https://placehold.co/840x300/0d1117/58a6ff/png?text=Substitua+por+sua+foto" alt="Foto de Thiago Oliveira" width="62%" />
+  <img src="./perfil.png" alt="Foto de Thiago Oliveira" width="62%" />
 </p>
 
 <p align="center"><em>
